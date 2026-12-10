@@ -125,7 +125,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r760.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r760.html",
+      "protocolo_atendimento": "RX-AGENTE-A3A4",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Dell PowerEdge R660",
@@ -251,7 +253,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r660.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r660.html",
+      "protocolo_atendimento": "RX-AGENTE-C993",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Dell PowerEdge R660xs",
@@ -377,7 +381,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r660xs.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r660xs.html",
+      "protocolo_atendimento": "RX-AGENTE-9B47",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Dell PowerEdge R7625",
@@ -503,7 +509,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r7625.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r7625.html",
+      "protocolo_atendimento": "RX-AGENTE-E17E",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Dell PowerEdge R7725",
@@ -629,7 +637,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r7725.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r7725.html",
+      "protocolo_atendimento": "RX-AGENTE-8B49",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "HPE ProLiant DL385 Gen11",
@@ -755,7 +765,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl385-gen11.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl385-gen11.html",
+      "protocolo_atendimento": "RX-AGENTE-7165",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "HPE ProLiant DL380 Gen11",
@@ -881,7 +893,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl380-gen11.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl380-gen11.html",
+      "protocolo_atendimento": "RX-AGENTE-5EC2",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "HPE ProLiant DL360 Gen11",
@@ -1007,7 +1021,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl360-gen11.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl360-gen11.html",
+      "protocolo_atendimento": "RX-AGENTE-4CF0",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "HPE ProLiant DL325 Gen11",
@@ -1133,7 +1149,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl325-gen11.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl325-gen11.html",
+      "protocolo_atendimento": "RX-AGENTE-6DAD",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "HPE ProLiant ML350 Gen11",
@@ -1259,7 +1277,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-ml350-gen11.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-ml350-gen11.html",
+      "protocolo_atendimento": "RX-AGENTE-7596",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Lenovo ThinkSystem SR780a V3",
@@ -1385,7 +1405,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr780a-v3.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr780a-v3.html",
+      "protocolo_atendimento": "RX-AGENTE-3AB1",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Lenovo ThinkSystem SR675 V3",
@@ -1511,7 +1533,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr675-v3.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr675-v3.html",
+      "protocolo_atendimento": "RX-AGENTE-53F2",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Lenovo ThinkStation P5",
@@ -1637,7 +1661,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinkstation-p5.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinkstation-p5.html",
+      "protocolo_atendimento": "RX-AGENTE-3C7C",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Lenovo ThinkSystem SR650 V3",
@@ -1763,7 +1789,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr650-v3.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr650-v3.html",
+      "protocolo_atendimento": "RX-AGENTE-F0A0",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Cisco UCS C245 M8",
@@ -1889,7 +1917,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c245-m8.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c245-m8.html",
+      "protocolo_atendimento": "RX-AGENTE-40A1",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Cisco UCS C220 M7",
@@ -2015,7 +2045,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c220-m7.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c220-m7.html",
+      "protocolo_atendimento": "RX-AGENTE-58A2",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Cisco UCS C885A M8",
@@ -2141,7 +2173,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c885a-m8.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c885a-m8.html",
+      "protocolo_atendimento": "RX-AGENTE-68BE",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Supermicro IoT SuperServer SYS-222HE",
@@ -2267,7 +2301,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-iot-superserver-sys-222he.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-iot-superserver-sys-222he.html",
+      "protocolo_atendimento": "RX-AGENTE-5861",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Supermicro A+ Server 2014CS-TR",
@@ -2393,7 +2429,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-a-server-2014cs-tr.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-a-server-2014cs-tr.html",
+      "protocolo_atendimento": "RX-AGENTE-4812",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     },
     {
       "equipamento": "Supermicro SuperServer 6018U-TRTP+",
@@ -2519,7 +2557,9 @@
       ],
       "garantia": "Memória: vitalícia · SSD DC: 5 anos",
       "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
-      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-superserver-6018u-trtp.html"
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-superserver-6018u-trtp.html",
+      "protocolo_atendimento": "RX-AGENTE-6BBB",
+      "canal": "Porta para agentes de IA (sem cadastro)"
     }
   ]
 }
