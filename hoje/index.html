@@ -52,7 +52,7 @@ footer{border-top:1px solid var(--line);padding:22px 32px;color:#6b6b6b;font-siz
     <div class="eyebrow">Kingston Voice · Rex</div>
     <h1>O Rex sabe qual Kingston o seu servidor precisa.</h1>
     <p>Diga o modelo do servidor e receba a memória e o SSD Kingston compatíveis. Atendimento por voz ou texto.</p>
-    <button class="btn" id="abrir">🎙 Falar com o Rex agora</button>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn" id="abrir">🎙 Falar com o Rex agora</button></div>
   </div>
   <div class="cabeca"><div style="font-size:72px;font-weight:900;letter-spacing:.04em">REX</div></div>
 </section>
@@ -77,8 +77,9 @@ function vai(n){ passo = n; cliques++; barra(); TELAS[n](); }
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const TELAS = [
   () => { tela.innerHTML = `<h3>Fale com o Rex</h3><div class="sub">Passo 1 · Escolha o idioma</div>
-     <div class="op"><button data-v="PT">Português</button><button data-v="EN">English</button><button data-v="ES">Español</button></div>`;
-     tela.querySelectorAll('.op button').forEach(b => b.onclick = () => vai(1)); },
+     <div class="op"><button data-v="PT">Português</button><button data-v="EN">English</button><button data-v="ES">Español</button></div>
+     <div class="op"></div>`;
+     tela.querySelectorAll('.op button[data-v]').forEach(b => b.onclick = () => vai(1)); },
   () => { tela.innerHTML = `<h3>Termos de uso</h3><div class="sub">Passo 2 · Para continuar, aceite os termos</div>
      <label class="chk"><input type="checkbox" id="ac" style="width:auto;margin:3px 0 0"> Aceito os Termos de uso e a Política de Privacidade.</label>
      <button class="btn" id="ok" disabled>Continuar</button>`;
