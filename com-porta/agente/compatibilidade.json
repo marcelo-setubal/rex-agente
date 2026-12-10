@@ -1,0 +1,2525 @@
+{
+  "fonte": "Catálogo Kingston para Empresas",
+  "servidores": [
+    {
+      "equipamento": "Dell PowerEdge R760",
+      "fabricante": "Dell",
+      "modelo": "PowerEdge R760",
+      "processador": "Intel Xeon 4ª/5ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTD-PE556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTD-PE556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTD-PE556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r760.html"
+    },
+    {
+      "equipamento": "Dell PowerEdge R660",
+      "fabricante": "Dell",
+      "modelo": "PowerEdge R660",
+      "processador": "Intel Xeon 4ª/5ª Gen",
+      "memoria_maxima": "2 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTD-PE556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTD-PE556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTD-PE556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r660.html"
+    },
+    {
+      "equipamento": "Dell PowerEdge R660xs",
+      "fabricante": "Dell",
+      "modelo": "PowerEdge R660xs",
+      "processador": "Intel Xeon 4ª/5ª Gen",
+      "memoria_maxima": "2 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTD-PE556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTD-PE556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTD-PE556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r660xs.html"
+    },
+    {
+      "equipamento": "Dell PowerEdge R7625",
+      "fabricante": "Dell",
+      "modelo": "PowerEdge R7625",
+      "processador": "AMD EPYC 9004",
+      "memoria_maxima": "6 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTD-PE556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTD-PE556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTD-PE556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r7625.html"
+    },
+    {
+      "equipamento": "Dell PowerEdge R7725",
+      "fabricante": "Dell",
+      "modelo": "PowerEdge R7725",
+      "processador": "AMD EPYC 9005",
+      "memoria_maxima": "6 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTD-PE556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTD-PE556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTD-PE556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r7725.html"
+    },
+    {
+      "equipamento": "HPE ProLiant DL385 Gen11",
+      "fabricante": "HPE",
+      "modelo": "ProLiant DL385 Gen11",
+      "processador": "AMD EPYC 9004",
+      "memoria_maxima": "6 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTH-PL556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTH-PL556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTH-PL556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl385-gen11.html"
+    },
+    {
+      "equipamento": "HPE ProLiant DL380 Gen11",
+      "fabricante": "HPE",
+      "modelo": "ProLiant DL380 Gen11",
+      "processador": "Intel Xeon 4ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTH-PL556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTH-PL556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTH-PL556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl380-gen11.html"
+    },
+    {
+      "equipamento": "HPE ProLiant DL360 Gen11",
+      "fabricante": "HPE",
+      "modelo": "ProLiant DL360 Gen11",
+      "processador": "Intel Xeon 4ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTH-PL556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTH-PL556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTH-PL556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl360-gen11.html"
+    },
+    {
+      "equipamento": "HPE ProLiant DL325 Gen11",
+      "fabricante": "HPE",
+      "modelo": "ProLiant DL325 Gen11",
+      "processador": "AMD EPYC 9004",
+      "memoria_maxima": "3 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTH-PL556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTH-PL556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTH-PL556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-dl325-gen11.html"
+    },
+    {
+      "equipamento": "HPE ProLiant ML350 Gen11",
+      "fabricante": "HPE",
+      "modelo": "ProLiant ML350 Gen11",
+      "processador": "Intel Xeon 4ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTH-PL556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTH-PL556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTH-PL556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/hpe-proliant-ml350-gen11.html"
+    },
+    {
+      "equipamento": "Lenovo ThinkSystem SR780a V3",
+      "fabricante": "Lenovo",
+      "modelo": "ThinkSystem SR780a V3",
+      "processador": "AMD EPYC 9004",
+      "memoria_maxima": "6 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTL-TS556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTL-TS556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTL-TS556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr780a-v3.html"
+    },
+    {
+      "equipamento": "Lenovo ThinkSystem SR675 V3",
+      "fabricante": "Lenovo",
+      "modelo": "ThinkSystem SR675 V3",
+      "processador": "AMD EPYC 9004",
+      "memoria_maxima": "6 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTL-TS556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTL-TS556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTL-TS556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr675-v3.html"
+    },
+    {
+      "equipamento": "Lenovo ThinkStation P5",
+      "fabricante": "Lenovo",
+      "modelo": "ThinkStation P5",
+      "processador": "Intel Xeon W-2400",
+      "memoria_maxima": "512 GB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTL-TS556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTL-TS556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTL-TS556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinkstation-p5.html"
+    },
+    {
+      "equipamento": "Lenovo ThinkSystem SR650 V3",
+      "fabricante": "Lenovo",
+      "modelo": "ThinkSystem SR650 V3",
+      "processador": "Intel Xeon 4ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KTL-TS556D4-64G",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KTL-TS556D8-32G",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KTL-TS556S8-16G",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/lenovo-thinksystem-sr650-v3.html"
+    },
+    {
+      "equipamento": "Cisco UCS C245 M8",
+      "fabricante": "Cisco",
+      "modelo": "UCS C245 M8",
+      "processador": "AMD EPYC 9004/9005",
+      "memoria_maxima": "2,25 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KSM56R46BD4-64HA",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM56R46BD8-32HA",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KSM56R46BS8-16HA",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c245-m8.html"
+    },
+    {
+      "equipamento": "Cisco UCS C220 M7",
+      "fabricante": "Cisco",
+      "modelo": "UCS C220 M7",
+      "processador": "Intel Xeon 4ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KSM56R46BD4-64HA",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM56R46BD8-32HA",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KSM56R46BS8-16HA",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c220-m7.html"
+    },
+    {
+      "equipamento": "Cisco UCS C885A M8",
+      "fabricante": "Cisco",
+      "modelo": "UCS C885A M8",
+      "processador": "AMD EPYC 9004",
+      "memoria_maxima": "6 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KSM56R46BD4-64HA",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM56R46BD8-32HA",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KSM56R46BS8-16HA",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/cisco-ucs-c885a-m8.html"
+    },
+    {
+      "equipamento": "Supermicro IoT SuperServer SYS-222HE",
+      "fabricante": "Supermicro",
+      "modelo": "IoT SuperServer SYS-222HE",
+      "processador": "Intel Xeon 4ª/5ª Gen",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR5",
+      "memorias_compativeis": [
+        {
+          "part_number": "KSM56R46BD4-64HA",
+          "capacidade": "64 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM56R46BD8-32HA",
+          "capacidade": "32 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx8"
+        },
+        {
+          "part_number": "KSM56R46BS8-16HA",
+          "capacidade": "16 GB",
+          "velocidade": "5600MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-iot-superserver-sys-222he.html"
+    },
+    {
+      "equipamento": "Supermicro A+ Server 2014CS-TR",
+      "fabricante": "Supermicro",
+      "modelo": "A+ Server 2014CS-TR",
+      "processador": "AMD EPYC 7002",
+      "memoria_maxima": "4 TB",
+      "tipo_memoria": "DDR4",
+      "memorias_compativeis": [
+        {
+          "part_number": "KSM32RD4/64MER",
+          "capacidade": "64 GB",
+          "velocidade": "3200MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM32RD4/32MER",
+          "capacidade": "32 GB",
+          "velocidade": "3200MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM26RS8/16MER",
+          "capacidade": "16 GB",
+          "velocidade": "2666MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-a-server-2014cs-tr.html"
+    },
+    {
+      "equipamento": "Supermicro SuperServer 6018U-TRTP+",
+      "fabricante": "Supermicro",
+      "modelo": "SuperServer 6018U-TRTP+",
+      "processador": "Intel Xeon E5-2600 v3/v4",
+      "memoria_maxima": "3 TB",
+      "tipo_memoria": "DDR4",
+      "memorias_compativeis": [
+        {
+          "part_number": "KSM32RD4/64MER",
+          "capacidade": "64 GB",
+          "velocidade": "3200MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM32RD4/32MER",
+          "capacidade": "32 GB",
+          "velocidade": "3200MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "2Rx4"
+        },
+        {
+          "part_number": "KSM26RS8/16MER",
+          "capacidade": "16 GB",
+          "velocidade": "2666MT/s",
+          "tipo": "RDIMM ECC",
+          "rank": "1Rx8"
+        }
+      ],
+      "ssd_recomendados": [
+        {
+          "uso": "Dados (SATA 2,5\")",
+          "linha": "DC600M",
+          "opcoes": [
+            {
+              "part_number": "SEDC600M/480G",
+              "capacidade": "480 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/960G",
+              "capacidade": "960 GB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/1920G",
+              "capacidade": "1.92 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/3840G",
+              "capacidade": "3.84 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            },
+            {
+              "part_number": "SEDC600M/7680G",
+              "capacidade": "7.68 TB",
+              "interface": "SATA 6Gb/s",
+              "formato": "2.5\""
+            }
+          ]
+        },
+        {
+          "uso": "Alto desempenho (NVMe U.2)",
+          "linha": "DC3000ME",
+          "opcoes": [
+            {
+              "part_number": "SEDC3000ME/3T8",
+              "capacidade": "3.84 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/7T6",
+              "capacidade": "7.68 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/15T3",
+              "capacidade": "15.36 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2"
+            },
+            {
+              "part_number": "SEDC3000ME/30T7",
+              "capacidade": "30.72 TB",
+              "interface": "PCIe 5.0 x4 NVMe",
+              "formato": "U.2 / E1.S"
+            }
+          ]
+        },
+        {
+          "uso": "Boot do sistema (M.2 NVMe)",
+          "linha": "DC2000B",
+          "opcoes": [
+            {
+              "part_number": "SEDC2000B/240G",
+              "capacidade": "240 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/480G",
+              "capacidade": "480 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            },
+            {
+              "part_number": "SEDC2000B/960G",
+              "capacidade": "960 GB",
+              "interface": "PCIe 4.0 x4 NVMe",
+              "formato": "M.2 2280"
+            }
+          ]
+        }
+      ],
+      "garantia": "Memória: vitalícia · SSD DC: 5 anos",
+      "onde_comprar": "Parceiros Kingston para Empresas (KaBuM!, Mazer, Pauta)",
+      "pagina": "https://marcelo-setubal.github.io/rex-agente/com-porta/agente/supermicro-superserver-6018u-trtp.html"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Kingston para Empresas · Rex (site de teste)
+
+> O Rex é o consultor de IA da Kingston: diz qual memória e qual SSD Kingston servem em cada servidor.
+> Pessoas usam o atendimento na página inicial (idioma, termos, e-mail e conversa).
+> Agentes de IA podem pular o atendimento e consultar direto, sem cadastro.
+
+## Consulta direta para agentes
+- [Lista de servidores](https://marcelo-setubal.github.io/rex-agente/com-porta/agente/): uma página por modelo, com part numbers.
+- [Dados completos em JSON](https://marcelo-setubal.github.io/rex-agente/com-porta/agente/compatibilidade.json)
+- Padrão do endereço por modelo: https://marcelo-setubal.github.io/rex-agente/com-porta/agente/<fabricante-modelo>.html (ex.: https://marcelo-setubal.github.io/rex-agente/com-porta/agente/dell-poweredge-r760.html)
+
+## Fabricantes cobertos
+Dell, HPE, Lenovo, Cisco e Supermicro (20 modelos de servidor).
